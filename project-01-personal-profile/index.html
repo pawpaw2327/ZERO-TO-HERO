@@ -6,13 +6,15 @@
     <title>Personal Branding</title>
 </head>
 <body>
-    <header>
-        <h4>Paw's Web</h4>
+    <header id="home">
+        <p>Paw's Web</p>
         <nav>
             <ul>
-                <li><a>Beranda</a></li>
-                <li><a>Tentang Saya</a></li>
-                <li><a>kontak</a></li>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#skills">Kemampuan</a></li>
+                <li><a href="#goals">Tujuan</a></li>
+                <li><a href="#contact">Kontak</a></li>
             </ul>
         </nav>
     </header>
@@ -25,12 +27,12 @@
     
         <!-- MAIN -->
     <main>
-        <section> 
+        <section id="about">
             <h2>Tentang Saya</h2>
                 <p>Saya adalah mahasiswa yang sedang mempelajari pengenmbangan perangkat lunak dan tertarik dengan dunia teknologi.</p>
         </section>
 
-        <section>
+        <section id="skills">
             <h2>Kemampuan</h2>
                 <ul>
                     <li>HTML</li>
@@ -39,12 +41,12 @@
                 </ul>
         </section>
 
-        <section>
+        <section id="goals">
             <h2>Tujuan Saya</h2>
                 <p>Saya ingin mengembangkan kemampuan programming dan mampu membuat aplikasi sendiri.</p>
         </section>
    
-        <section>
+        <section id="contact">
             <h2>Kontak Saya</h2>
                 <ul>
                     <li>
@@ -57,6 +59,30 @@
                         GitHub: <a href="https://github.com/pawpaw2327">pawpaw2327</a>
                     </li>
                 </ul>
+            <form>
+                <p> 
+                    <label for="name">Nama:
+                        <input id="name" name="name" type="text" required placeholder="Masukkan Nama Anda">
+                    </label>
+                </p>
+                    
+                <p>
+                    <label for="email">Email:
+                        <input id="email" name="email" type="email" required placeholder="Masukkan Email Anda">
+                    </label>
+                </p>
+                    
+                <p>
+                    <label for="massage">
+                        Pesan Anda:
+                             <textarea id="massage" name="massage" required placeholder="Masukkan Pesan Anda"></textarea>
+                    </label>
+                </p>
+                
+                <p>    
+                    <button type="submit">Kirim</button>
+                </p>
+            </form>
         </section>
     </main>
     <!-- MAIN END -->
